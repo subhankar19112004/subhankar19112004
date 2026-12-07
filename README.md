@@ -72,7 +72,7 @@ I work primarily with the JavaScript ecosystem, developing interactive React int
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Products Not Projects
 
 ### 🎬 Netflix-AI — AI-Powered Movie Discovery
 
