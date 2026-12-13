@@ -28,7 +28,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=subhankar19112004&label=PROFILE+VIEWS&color=6366F1&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=subhankar19112004&label=PROFILE+VIEWS&color=6366F1&style=flat-square" alt="Profile Interactions"/>
 
 </div>
 
