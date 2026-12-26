@@ -1,5 +1,5 @@
 <!-- =========================================================
-     SUBHANKAR JENA | GITHUB PROFILE README
+     SUBHANKAR JENA || GITHUB PROFILE README
      ========================================================= -->
 
 <div align="center">
